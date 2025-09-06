@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc Nghiệm - Nghệ Thuật Bán Hàng 5P Hiện Đại</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #1E40AF, #A21CAF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .quiz-bg {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#dbeafe 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        /* Style for correct answer explanation */
+        .feedback-explanation {
+            background-color: #f0fdf4; /* green-50 */
+            border-left: 4px solid #22c55e; /* green-500 */
+            padding: 12px;
+            margin-top: 12px;
+            border-radius: 0 8px 8px 0;
+            color: #15803d; /* green-800 */
+        }
+    </style>
+</head>
+<body class="quiz-bg text-gray-700">
+
+    <div class="container mx-auto px-4 py-8 md:py-16">
+        <div class="max-w-3xl mx-auto">
+            <header class="text-center mb-12">
+                <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">Bài Tập Tình Huống</h1>
+                <p class="text-lg text-gray-600">Kiểm tra & Vận dụng Mô Hình Bán Hàng 5P</p>
+            </header>
+
+            <main id="quiz-container" class="bg-white p-6 sm:p-8 md:p-10 rounded-2xl shadow-xl space-y-8">
+                
+                <!-- Question 1 -->
+                <div class="quiz-question">
+                    <p class="text-lg font-semibold mb-4 text-gray-800"><span class="font-bold">Câu 1:</span> Theo mô hình "Người Nông Dân", yếu tố nào được ưu tiên hàng đầu và chiếm nhiều thời gian nhất?</p>
+                    <div class="space-y-3">
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q1" value="1" class="mr-3">A. Xây dựng mối quan hệ và niềm tin với khách hàng.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q1" value="0" class="mr-3">B. Trình bày tất cả tính năng nổi bật của sản phẩm.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q1" value="0" class="mr-3">C. Đưa ra chương trình khuyến mại hấp dẫn để chốt sale.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q1" value="0" class="mr-3">D. Chốt sale thật nhanh trong lần gặp đầu tiên.</label>
+                    </div>
+                    <div class="feedback mt-3 text-sm font-medium min-h-[20px]"></div>
+                    <div class="explanation hidden mt-3">
+                        <p class="feedback-explanation"><strong>Giải thích:</strong> Mô hình mới dành 40% thời gian để xây dựng mối quan hệ. Như trong bài giảng: "Việc đầu tiên muốn bán hàng thì mình phải xây dựng cái gì? Niềm tin là cái đầu tiên. Xây dựng mối quan hệ là cái đầu tiên."</p>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="quiz-question">
+                    <p class="text-lg font-semibold mb-4 text-gray-800"><span class="font-bold">Câu 2:</span> Vấn đề cốt lõi của lối bán hàng "Thợ Săn" là gì?</p>
+                    <div class="space-y-3">
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q2" value="0" class="mr-3">A. Dành quá ít thời gian để nói về giá.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q2" value="1" class="mr-3">B. Cố gắng chốt sale khi chưa có niềm tin và chưa hiểu nhu cầu khách hàng.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q2" value="0" class="mr-3">C. Quá tập trung vào việc tìm hiểu nhu cầu mà quên mất việc trình bày.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q2" value="0" class="mr-3">D. Không có đủ bằng chứng (Proof) về hiệu quả sản phẩm.</label>
+                    </div>
+                    <div class="feedback mt-3 text-sm font-medium min-h-[20px]"></div>
+                     <div class="explanation hidden mt-3">
+                        <p class="feedback-explanation"><strong>Giải thích:</strong> Lối mòn "Thợ Săn" thất bại vì họ "chốt trong khi khách hàng không tin mình... và trình bày trong khi không hiểu nhu cầu của họ." Đây là một việc làm ngược đời và kém hiệu quả.</p>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="quiz-question">
+                    <p class="text-lg font-semibold mb-4 text-gray-800"><span class="font-bold">Câu 3:</span> Trong "Con Đường Nông Dân", vai trò của "Product" (Sản phẩm) được chuyển hóa thành gì?</p>
+                    <div class="space-y-3">
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q3" value="0" class="mr-3">A. Một mặt hàng có giá cạnh tranh nhất thị trường.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q3" value="0" class="mr-3">B. Một danh sách các tính năng vượt trội để thuyết phục khách hàng.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q3" value="1" class="mr-3">C. Một giải pháp được "thiết kế riêng" để giải quyết nỗi đau của khách hàng.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q3" value="0" class="mr-3">D. Một công cụ để chốt sale nhanh chóng và hiệu quả.</label>
+                    </div>
+                    <div class="feedback mt-3 text-sm font-medium min-h-[20px]"></div>
+                     <div class="explanation hidden mt-3">
+                        <p class="feedback-explanation"><strong>Giải thích:</strong> Sản phẩm không còn là sản phẩm đơn thuần mà trở thành giải pháp. "Bạn thiết kế một cái giải pháp cá nhân hóa và riêng cho từng khách hàng, thì họ sẽ cảm thấy hạnh phúc hơn rất nhiều."</p>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="quiz-question">
+                    <p class="text-lg font-semibold mb-4 text-gray-800"><span class="font-bold">Câu 4:</span> Một khách hàng tiềm năng vừa kết nối với bạn. Theo mô hình 5P mới, việc đầu tiên bạn nên làm là gì?</p>
+                    <div class="space-y-3">
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q4" value="0" class="mr-3">A. Gửi ngay cho họ một catalogue sản phẩm đầy đủ nhất.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q4" value="0" class="mr-3">B. Hỏi ngay về ngân sách của họ để đề xuất sản phẩm phù hợp.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q4" value="1" class="mr-3">C. Tìm hiểu về họ, công việc của họ và bắt đầu xây dựng một mối quan hệ.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q4" value="0" class="mr-3">D. Mời họ tham gia chương trình khuyến mại đang diễn ra.</label>
+                    </div>
+                    <div class="feedback mt-3 text-sm font-medium min-h-[20px]"></div>
+                     <div class="explanation hidden mt-3">
+                        <p class="feedback-explanation"><strong>Giải thích:</strong> Chữ P đầu tiên là People (Con người). Phải tập trung vào con người và xây dựng quan hệ trước khi nói về sản phẩm. "Việc đầu tiên, phải tập trung vào con người trước đã. Muốn làm gì thì làm."</p>
+                    </div>
+                </div>
+                
+                 <!-- Question 5 -->
+                <div class="quiz-question">
+                    <p class="text-lg font-semibold mb-4 text-gray-800"><span class="font-bold">Câu 5:</span> Tại sao việc tìm hiểu "Nỗi đau" (Pain Points) và "Ưu tiên" (Priorities) lại quan trọng trước khi giới thiệu sản phẩm?</p>
+                    <div class="space-y-3">
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q5" value="1" class="mr-3">A. Vì nó giúp bạn biến sản phẩm thành một giải pháp có giá trị và phù hợp nhất với họ.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q5" value="0" class="mr-3">B. Để chứng tỏ bạn là một người bán hàng chuyên nghiệp và có kiến thức.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q5" value="0" class="mr-3">C. Để có thể bán được sản phẩm có giá cao nhất.</label>
+                        <label class="block p-4 border rounded-lg hover:bg-gray-50 cursor-pointer has-[:checked]:bg-blue-50 has-[:checked]:border-blue-400 transition-all duration-200"><input type="radio" name="q5" value="0" class="mr-3">D. Vì đó là một bước bắt buộc trong quy trình bán hàng.</label>
+                    </div>
+                    <div class="feedback mt-3 text-sm font-medium min-h-[20px]"></div>
+                     <div class="explanation hidden mt-3">
+                        <p class="feedback-explanation"><strong>Giải thích:</strong> Để biến sản phẩm thành giải pháp, bạn "phải hiểu 2 thứ: Vấn đề của họ và mong muốn của họ". Hiểu nỗi đau và ưu tiên là chìa khóa để tạo ra một lời đề nghị không thể chối từ.</p>
+                    </div>
+                </div>
+
+                <div class="text-center pt-6">
+                     <p id="quiz-summary" class="mt-6 text-xl font-bold h-10"></p>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script>
+        const questions = document.querySelectorAll('.quiz-question');
+        let answeredCount = 0;
+        let score = 0;
+
+        questions.forEach((question, index) => {
+            const radios = question.querySelectorAll(`input[name="q${index+1}"]`);
+            const feedbackEl = question.querySelector('.feedback');
+            const explanationEl = question.querySelector('.explanation');
+
+            radios.forEach(radio => {
+                radio.addEventListener('change', () => {
+                    // Disable all options in this question
+                    radios.forEach(r => r.disabled = true);
+
+                    const isCorrect = radio.value === '1';
+
+                    if (isCorrect) {
+                        score++;
+                        feedbackEl.textContent = 'Chính xác!';
+                        feedbackEl.classList.add('text-green-600');
+                    } else {
+                        feedbackEl.textContent = 'Chưa đúng.';
+                        feedbackEl.classList.add('text-red-600');
+                        // Highlight the correct answer
+                        const correctRadio = question.querySelector('input[value="1"]');
+                        correctRadio.parentElement.classList.add('bg-green-100', 'border-green-400');
+                    }
+                    
+                    explanationEl.classList.remove('hidden');
+                    answeredCount++;
+                    
+                    if (answeredCount === questions.length) {
+                        showFinalScore();
+                    }
+                });
+            });
+        });
+
+        function showFinalScore() {
+            const quizSummary = document.getElementById('quiz-summary');
+            quizSummary.textContent = `Bạn đã hoàn thành! Kết quả: ${score}/${questions.length} câu đúng.`;
+            if (score === questions.length) {
+                quizSummary.classList.add('text-green-600');
+            } else if (score >= questions.length / 2) {
+                quizSummary.classList.add('text-orange-500');
+            } else {
+                 quizSummary.classList.add('text-red-500');
+            }
+        }
+    </script>
+
+</body>
+</html>
+
